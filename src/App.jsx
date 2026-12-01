@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import "./App.css";
 
@@ -23,6 +24,13 @@ const PROJETOS = [
     stack: ["BI", "Análise de dados"],
     repo: "#", // TODO: link do repositório
   },
+];
+
+const HABILIDADES = [
+  { grupo: "Linguagens", itens: ["Python", "JavaScript"] },
+  { grupo: "Front-end", itens: ["React", "Vite", "HTML e CSS", "Tkinter"] },
+  { grupo: "Ferramentas", itens: ["Git e GitHub", "Linux", "VS Code", "Figma"] },
+  { grupo: "Áreas de interesse", itens: ["Business Intelligence", "Análise de dados", "Inteligência Artificial"] },
 ];
 
 function useTema() {
@@ -140,6 +148,26 @@ export default function App() {
                   ))}
                 </ul>
                 {p.repo !== "#" && <a href={p.repo}>Ver repositório</a>}
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="habilidades" className="secao">
+          <h2>Habilidades</h2>
+          <p>
+            Nível básico, já caminhando para o intermediário. Aprendo rápido e
+            estou sempre praticando com projetos reais.
+          </p>
+          <div className="grade">
+            {HABILIDADES.map((h) => (
+              <article className="cartao" key={h.grupo}>
+                <h3>{h.grupo}</h3>
+                <ul className="stack">
+                  {h.itens.map((i) => (
+                    <li key={i}>{i}</li>
+                  ))}
+                </ul>
               </article>
             ))}
           </div>
