@@ -19,9 +19,9 @@ const TRAJETORIA = [
 ];
 const PROJETO = {
   nome: "Gestão Hut",
-  status: "Em desenvolvimento",
+  status: "Concluído",
   contexto: "Projeto acadêmico de business intelligence sobre a operação da Pizza Hut",
-  desc: "Uma interface de gestão que reúne os dados das unidades para acompanhar o desempenho operacional. Desenvolvi uma branch do projeto e atuo nas funcionalidades de inteligência artificial.",
+  desc: "Uma interface de gestão que reúne os dados das unidades para acompanhar o desempenho operacional. Desenvolvi uma branch do projeto e atuei nas funcionalidades de inteligência artificial.",
   recursos: [
     "Indicadores e comparação entre unidades",
     "Metas e visualização de desempenho",
