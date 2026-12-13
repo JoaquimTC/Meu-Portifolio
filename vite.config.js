@@ -3,5 +3,6 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Meu-Portifolio/", // precisa ser igual ao nome do repositório no GitHub
+  // Na Vercel o site fica na raiz; no GitHub Pages, na pasta do repositório.
+  base: process.env.VERCEL ? "/" : "/Meu-Portifolio/",
 });
