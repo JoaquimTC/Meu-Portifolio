@@ -239,9 +239,9 @@ export default function App() {
           <div className="sobre-foto reveal"><img src={FOTO} alt="Joaquim de braços cruzados, com camiseta preta e crachá" width="900" height="1291" loading="lazy"/></div>
           <div className="sobre-texto reveal" style={{ "--i": 1 }} data-boneco="sentar">
             <div className="titulo titulo-esq"><p className="titulo-sub">Quem sou eu</p><h2 id="sobre-t"><span>Sobre</span> minha jornada</h2></div>
-            <p>Sou o Joaquim, estudante de <strong>Engenharia da Computação</strong> na Universidade Ceuma e membro da <strong>Liga de Inteligência Artificial (LIA)</strong>.</p>
+            <p>Sou <strong>Antônio Joaquim Freitas Lopes</strong>, mas pode me chamar de Joaquim. Sou estudante de <strong>Engenharia da Computação</strong> na Universidade Ceuma e membro da <strong>Liga Acadêmica de Inteligência Artificial (LIA)</strong>.</p>
             <p>Comecei em Ciências Sociais e vim para a computação pelas oportunidades do <strong>Oxygeni Hub</strong>, onde tenho contato direto com empresas e projetos reais.</p>
-            <p>Hoje meu foco é <strong>React</strong>, <strong>Python</strong> e <strong>inteligência artificial</strong>.</p>
+            <p>Hoje uso <strong>React</strong> e <strong>Python</strong> para trabalhar com <strong>dados, BI e inteligência artificial</strong>.</p>
           </div>
         </div>
         <dl className="fatos reveal">{FATOS.map(([t, d]) => <div key={t}><dd>{d}</dd><dt>{t}</dt></div>)}</dl>
