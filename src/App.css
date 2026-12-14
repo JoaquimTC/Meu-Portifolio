@@ -303,3 +303,5 @@ html{scroll-padding-top:64px}
   #projeto .mini-tags{margin-top:16px}
   #projeto .nota{margin-top:14px;padding-top:10px;font-size:12px}
 }
+#projeto .projeto-figura{background:#101010}
+#projeto .projeto-capa{object-fit:contain;object-position:center}

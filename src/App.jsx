@@ -180,7 +180,7 @@ export default function App() {
 
   return <div className="pagina">
     <div className="grade" aria-hidden="true"/>
-    <Boneco/>
+    {/* Boneco 3D desligado em 2026-12-14. Para religar, troque esta linha por <Boneco/> */}
     <a className="skip-link" href="#projeto">Pular para o projeto</a>
     <header className="topo"><div className="topo-inner">
       <a className="marca" href="#inicio">Joaquim<span>.dev</span></a>
@@ -217,7 +217,7 @@ export default function App() {
       <section className="secao" id="projeto" aria-labelledby="projeto-t">
         <Titulo id="projeto-t" sub="Em destaque" fino="Meu" forte="projeto"/>
         <article className="projeto reveal" data-boneco="sentar">
-          <div className="projeto-figura"><img className="projeto-capa" src={`${import.meta.env.BASE_URL}gestao-hut-capa.webp`} alt="" loading="lazy" width="1800" height="1650"/></div>
+          <div className="projeto-figura"><img className="projeto-capa" src={`${import.meta.env.BASE_URL}gestao-hut-login.webp`} alt="Tela de entrada do Gestão Hut" loading="lazy" width="1680" height="1065"/></div>
           <div className="projeto-info">
             <div className="card-topo"><span className="card-local">{PROJETO.contexto}</span><span className="selo">{PROJETO.status}</span></div>
             <h3>{PROJETO.nome}</h3>
